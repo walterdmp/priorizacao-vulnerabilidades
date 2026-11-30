@@ -1,0 +1,25 @@
+item,produtos_cpe,quantidade,criticidade,exposicao,horas
+Estações Windows 11,microsoft:windows_11;microsoft:windows_11_21h2;microsoft:windows_11_22h2;microsoft:windows_11_23h2;microsoft:windows_11_24h2;microsoft:windows_11_25h2,500,2,interna,6
+Active Directory (Windows Server 2022),microsoft:windows_server_2022,4,3,interna,8
+Servidores de aplicação Windows Server 2019,microsoft:windows_server_2019,10,3,interna,8
+E-mail Microsoft Exchange Server,microsoft:exchange_server;microsoft:exchange_server_subscription_edition,2,3,internet,6
+Intranet Microsoft SharePoint Server,microsoft:sharepoint_server;microsoft:sharepoint_enterprise_server,2,2,interna,4
+Banco do ERP Microsoft SQL Server,microsoft:sql_server;microsoft:sql_server_2019;microsoft:sql_server_2022,4,3,interna,4
+Microsoft 365 Apps (Office),microsoft:365_apps,500,1,interna,2
+Navegador Microsoft Edge,microsoft:edge_chromium,500,1,internet,1
+Navegador Google Chrome,google:chrome,200,1,internet,1
+Adobe Acrobat Reader,adobe:acrobat_reader_dc,500,1,interna,2
+Firewall e VPN Fortinet FortiOS,fortinet:fortios,2,3,internet,6
+Acesso remoto Citrix NetScaler,citrix:netscaler_gateway;citrix:netscaler_application_delivery_controller;citrix:application_delivery_controller;citrix:application_delivery_controller_firmware;citrix:gateway;citrix:gateway_firmware,2,3,internet,4
+VMware ESXi,vmware:esxi,8,3,interna,8
+VMware vCenter,vmware:vcenter_server,1,3,interna,6
+Atlassian Confluence,atlassian:confluence_data_center;atlassian:confluence_server,1,2,internet,3
+Atlassian Jira,atlassian:jira_data_center;atlassian:jira_server,1,2,interna,3
+GitLab (desenvolvimento),gitlab:gitlab,1,2,internet,2
+Proxy reverso nginx do portal,f5:nginx;f5:nginx_open_source,4,3,internet,2
+Servidores Linux do portal (kernel),linux:linux_kernel,30,3,internet,4
+OpenSSH dos servidores,openbsd:openssh,30,3,internet,2
+PostgreSQL do portal,postgresql:postgresql,2,3,interna,3
+Backup Veeam Backup & Replication,veeam:veeam_backup_\&_replication,2,3,interna,3
+Troca de arquivos MOVEit Transfer,progress:moveit_transfer,1,3,internet,2
+Switches Cisco IOS XE,cisco:ios_xe,20,3,interna,8

@@ -1,0 +1,9 @@
+métrica,antes,depois
+CVEs na tabela,148056,141992
+CVEs rejeitadas,6064,0
+Tipo da data de publicação,str,datetime64[us]
+CVEs sem gravidade,908,0
+Vetor escrito como ADJACENT,161,0
+Linhas repetidas de produtos,352725,0
+CVEs sem produto,25715,24331
+CVEs do kernel Linux sem produto,1345,0
